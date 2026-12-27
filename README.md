@@ -1,2 +1,2 @@
-# Deep_Learning_PyTorch
+# PyTorch
 Deep Learning with PyTorch
